@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 205 40% 6%;
+  --foreground: 180 14% 95%;
+  --card: 210 35% 11%;
+  --muted: 209 20% 70%;
+  --accent: 175 84% 38%;
+  --danger: 358 84% 67%;
+  --warning: 43 89% 58%;
+  --success: 155 70% 48%;
+}
+
+* {
+  border-color: hsl(0 0% 100% / 0.1);
+}
+
+body {
+  color: hsl(var(--foreground));
+  background:
+    radial-gradient(circle at 15% 15%, rgba(20, 184, 166, 0.22), transparent 28%),
+    radial-gradient(circle at 80% 25%, rgba(8, 145, 178, 0.18), transparent 35%),
+    radial-gradient(circle at 55% 90%, rgba(251, 191, 36, 0.16), transparent 35%),
+    hsl(var(--background));
+  min-height: 100vh;
+  font-family: var(--font-display), sans-serif;
+}
+
+code,
+pre,
+.font-mono {
+  font-family: var(--font-mono), monospace;
+}
+
+.grid-panels {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+@media (max-width: 1024px) {
+  .grid-panels {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+}
