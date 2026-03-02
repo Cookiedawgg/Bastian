@@ -159,9 +159,4 @@ npm run dev
 - Rate Limit Trigger
 - Legitimate Request
 
-## Submission Support Docs
 
-- Alignment matrix vs PDF concepts: [docs/alignment_matrix.md](/home/samarth/Bastian_MVP/docs/alignment_matrix.md)
-- Judge demo script: [docs/demo_script.md](/home/samarth/Bastian_MVP/docs/demo_script.md)
-- Feature purpose guide: [docs/feature_purpose.md](/home/samarth/Bastian_MVP/docs/feature_purpose.md)
-- Security explanation: [docs/security_explanation.md](/home/samarth/Bastian_MVP/docs/security_explanation.md)
